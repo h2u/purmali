@@ -1,0 +1,25 @@
+{
+  "name": "purmali/purmali",
+  "description": "Purmali content management framework and Skynet CMS",
+  "type": "project",
+  "keywords": ["cms", "cmf", "laravel", "content management", "shared hosting"],
+  "homepage": "https://purmali.com",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Purmali contributors",
+      "homepage": "https://purmali.com"
+    }
+  ],
+  "support": {
+    "docs": "https://docs.purmali.com",
+    "issues": "https://github.com/h2u/purmali/issues",
+    "source": "https://github.com/h2u/purmali"
+  },
+  "require": {
+    "php": "~8.5.0",
+    "ext-intl": "*"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
