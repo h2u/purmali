@@ -12,12 +12,12 @@
 - **Site building.** Blade templates, chunks, snippets, event handlers and scheduled actions stored as files and editable in the browser with revision history.
 - **Administration.** Skynet, built with Vue 3, TypeScript and Inertia: dashboards, roles with granular permissions, an activity log, backups, site transfer and core upgrades from the browser.
 - **Extensions.** Core features and extensions use the same public SDK; extensions install from Skynet, from an extension registry or as Composer packages.
-- **Databases.** PostgreSQL, MySQL and MongoDB from the same codebase.
+- **Databases.** PostgreSQL and MySQL from the same codebase.
 
 ## Requirements
 
-- PHP 8.5 with the `intl` extension (`mongodb` for MongoDB).
-- PostgreSQL, MySQL or MongoDB.
+- PHP 8.5 with the `intl` extension.
+- PostgreSQL or MySQL.
 
 ## Installation
 
